@@ -1,0 +1,15 @@
+/* CalmPilot's site: the pages carry their own styles; this is the type and what a phone needs. */
+@font-face { font-family: "Lexend Deca"; src: url("fonts/LexendDeca.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+html { overflow-x: clip; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; overflow-x: clip; background: #f2efe7; }
+a { color: #3f6f86; }
+a:hover { color: #2c5163; }
+a:focus-visible { outline: 3px solid #3f6f86; outline-offset: 3px; border-radius: 4px; }
+img { max-width: 100%; }
+@media (max-width: 640px) {
+  h1 { font-size: 38px !important; letter-spacing: -0.8px !important; }
+  h2 { font-size: 30px !important; letter-spacing: -0.5px !important; }
+  .wide { display: none !important; }       /* Studio's window, drawn: too small to read */
+  main h2 { font-size: 24px !important; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
