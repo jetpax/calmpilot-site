@@ -9,7 +9,6 @@ img { max-width: 100%; }
 @media (max-width: 640px) {
   h1 { font-size: 38px !important; letter-spacing: -0.8px !important; }
   h2 { font-size: 30px !important; letter-spacing: -0.5px !important; }
-  .wide { display: none !important; }       /* Studio's window, drawn: too small to read */
   main h2 { font-size: 24px !important; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

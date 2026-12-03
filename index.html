@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CalmPilot: a calm e-reader that does a little more</title>
-<meta name="description" content="CalmPilot turns the Xteink X4 Pro and the BOOX Picco into calm e-readers with a home of tiles, a clock that runs while they sleep, and apps you can write yourself.">
+<meta name="description" content="CalmPilot turns the Xteink X4 Pro and the BOOX Picco into calm e-readers with an agent that explains what you read, a clock that runs while they sleep, and apps you can write yourself. No account.">
 <meta property="og:title" content="CalmPilot: a calm e-reader that does a little more">
-<meta property="og:description" content="CalmPilot turns the Xteink X4 Pro and the BOOX Picco into calm e-readers with a home of tiles, a clock that runs while they sleep, and apps you can write yourself.">
+<meta property="og:description" content="CalmPilot turns the Xteink X4 Pro and the BOOX Picco into calm e-readers with an agent that explains what you read, a clock that runs while they sleep, and apps you can write yourself. No account.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://calmpilot.ink/">
 <meta property="og:image" content="https://calmpilot.ink/img/card.jpg">
@@ -25,6 +25,7 @@
 <span style="flex: 1"></span>
 <nav aria-label="Welcome" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px">
 <a href="#yours" style="color: #191816; text-decoration: none">What it does</a>
+<a href="#agent" style="color: #191816; text-decoration: none">The agent</a>
 <a href="#clock" style="color: #191816; text-decoration: none">The clock</a>
 <a href="#apps" style="color: #191816; text-decoration: none">Apps</a>
 <a href="#webapp" style="color: #191816; text-decoration: none">CalmPilot Studio</a>
@@ -36,7 +37,7 @@
 <div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <span style="font-size: 13px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #5c574d">New software for the Xteink X4 Pro and the BOOX Picco</span>
 <h1 style="margin: 0; font-size: 60px; line-height: 1.04; font-weight: 500; letter-spacing: -1.8px">Turn your pocket e-reader into the calmest computer you own.</h1>
-<p style="margin: 0; max-width: 580px; font-size: 20px; line-height: 1.55; font-weight: 300; color: #3d3a33">It still reads your books. Now it also plays chess, shows the weather and today's Word Hive, takes notes from your AI agents, runs apps you write in Python, and keeps the time while it sleeps. All on e-paper, with no notifications.</p>
+<p style="margin: 0; max-width: 580px; font-size: 20px; line-height: 1.55; font-weight: 300; color: #3d3a33">It still reads your books. Now an agent can explain the hard parts, apps bring chess, the weather and the night sky, and it keeps the time while it sleeps. All on e-paper, with no account and no notifications.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px">
 <a href="https://studio.calmpilot.ink/" data-goatcounter-click="to-studio" style="display: inline-flex; align-items: center; justify-content: center; height: 54px; padding: 0 30px; border-radius: 999px; background: #191816; color: #fbf9f4; font-size: 17px; font-weight: 500; text-decoration: none">Set up a reader</a>
 <a href="https://studio.calmpilot.ink/" data-goatcounter-click="to-studio" style="display: inline-flex; align-items: center; justify-content: center; height: 54px; padding: 0 26px; border-radius: 999px; border: 1.5px solid #191816; color: #191816; font-size: 17px; font-weight: 500; text-decoration: none">My reader has CalmPilot</a>
@@ -45,10 +46,10 @@
 </div>
 <div style="flex: 1 1 340px; display: flex; justify-content: center; position: relative">
 <div aria-hidden="true" style="position: absolute; width: 440px; height: 440px; top: 50%; left: 50%; margin: -220px 0 0 -220px; border-radius: 999px; background: #e7e0cf"></div>
-<div role="img" aria-label="CalmPilot's night clock on the reader: Monday, 5:07, November 30" style="position: relative; width: 330px; height: 540px; box-sizing: border-box; padding: 30px 20px 64px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 34px; box-shadow: 0 34px 70px rgba(25, 24, 22, 0.25)">
+<div role="img" aria-label="CalmPilot's night clock on the reader: Monday, 05:07, November 30" style="position: relative; width: 330px; height: 540px; box-sizing: border-box; padding: 30px 20px 64px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 34px; box-shadow: 0 34px 70px rgba(25, 24, 22, 0.25)">
 <div style="height: 100%; box-sizing: border-box; background: #121212; border-radius: 4px; padding: 24px 0 20px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; color: #efece4">
 <span style="font-size: 27px; font-weight: 500; letter-spacing: 0.5px">MONDAY</span>
-<span style="display: flex; flex-direction: column; align-items: center; font-size: 152px; font-weight: 500; line-height: 0.92; letter-spacing: -4px"><span>5</span><span>07</span></span>
+<span style="display: flex; flex-direction: column; align-items: center; font-size: 152px; font-weight: 500; line-height: 0.92; letter-spacing: -4px"><span>05</span><span>07</span></span>
 <span style="font-size: 25px; font-weight: 500; letter-spacing: 0.5px">NOVEMBER 30</span>
 </div>
 </div>
@@ -68,90 +69,46 @@
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 48px">
 
 <figure style="flex: 1 1 300px; max-width: 340px; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 28px">
-<div role="img" aria-label="CalmPilot's Home on the reader: the clock, minutes read today, the book to carry on with, the weather and Word Hive" style="width: 300px; box-sizing: border-box; padding: 22px 18px 40px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 26px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18)">
-<div style="position: relative; width: 264px; height: 440px; overflow: hidden; background: #ffffff; border-radius: 3px">
-<div style="position: absolute; top: 0; left: 0; width: 480px; height: 800px; transform: scale(0.55); transform-origin: 0 0; background: #ffffff; color: #000000; font-family: 'Lexend Deca', sans-serif">
-<div style="height: 56px; display: flex; align-items: center; padding: 0 20px; font-size: 22px; font-weight: 500"><span style="width: 90px">9:41</span><span style="flex: 1; text-align: center; font-size: 23px">CalmPilot</span><span style="width: 90px; display: flex; justify-content: flex-end; align-items: center; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0"></path><circle cx="12" cy="20" r="1"></circle></svg><span style="width: 30px; height: 15px; background: #000000; border-radius: 3px"></span></span></div>
-<div style="position: absolute; top: 68px; left: 16px; right: 16px; bottom: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 12px">
-<div style="border: 2.5px solid #000000; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px"><span style="font-size: 56px; font-weight: 600; letter-spacing: -1px">9:41</span><span style="font-size: 15px; font-weight: 500">Monday 30 Nov</span></div>
-<div style="border: 2.5px solid #000000; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between"><span style="font-size: 15px">Read today</span><span style="font-size: 46px; font-weight: 600">24 min</span><span style="font-size: 14px">5 days in a row</span></div>
-<div style="grid-column: 1 / span 2; grid-row: 2 / span 2; border: 2.5px solid #000000; border-radius: 16px; padding: 14px; display: flex; gap: 16px">
-<div style="flex: none; width: 214px; box-sizing: border-box; border: 2px solid #000000; background: #1a1a1a; padding: 14px; display: flex; flex-direction: column; justify-content: space-between">
-<svg width="182" height="150" viewBox="0 0 182 150" aria-hidden="true"><g fill="none" stroke="#ffffff" stroke-width="1.6"><path d="M0 130 C40 100 70 120 100 95 S150 70 182 80"></path><path d="M0 145 C50 120 90 140 130 115 S170 105 182 108"></path><circle cx="140" cy="38" r="16"></circle></g></svg>
-<div style="background: #ffffff; padding: 12px 8px; text-align: center; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 19px; font-weight: 700; letter-spacing: 1px; line-height: 1.15">PRIDE AND PREJUDICE</span><span style="font-size: 12px; font-weight: 600; letter-spacing: 2px">JANE AUSTEN</span></div>
-</div>
-<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding-top: 4px">
-<span style="font-size: 15px">Carry on</span>
-<span style="font-size: 24px; font-weight: 600; line-height: 1.2">Pride and Prejudice</span>
-<span style="font-size: 15px">Jane Austen</span>
-<span style="flex: 1"></span>
-<span style="font-size: 15px">38% read</span>
-<span style="height: 10px; border: 2px solid #000000; border-radius: 999px; overflow: hidden"><span style="display: block; width: 38%; height: 100%; background: #000000"></span></span>
-</div>
-</div>
-<div style="border: 2.5px solid #000000; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between"><span style="font-size: 15px">Lisbon</span><span style="font-size: 48px; font-weight: 600">14°</span><span style="font-size: 14px">Overcast · 17° / 8°</span></div>
-<div style="border: 2.5px solid #000000; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between"><span style="font-size: 15px">Word Hive</span><span style="font-size: 48px; font-weight: 600">18</span><span style="font-size: 14px">Good · 41 pts</span></div>
-</div>
-</div>
-</div>
-</div>
+<div style="width: 300px; box-sizing: border-box; padding: 22px 18px 40px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 26px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18)"><img src="img/reader_home.png" width="480" height="800" loading="lazy" alt="CalmPilot's Home on the reader: the clock, minutes read today, Man and Superman to carry on with, Agent and Chess" style="display: block; width: 100%; height: auto; border-radius: 3px"></div>
 <figcaption style="display: flex; flex-direction: column; gap: 10px; text-align: left; align-self: stretch">
 <strong style="font-size: 22px; font-weight: 500">A Home you arrange</strong>
-<span style="font-size: 16px; line-height: 1.6; font-weight: 300; color: #3d3a33">What you're reading, how long you read today, the weather, today's Word Hive: tiles you set out from CalmPilot Studio.</span>
+<span style="font-size: 16px; line-height: 1.6; font-weight: 300; color: #3d3a33">What you're reading, how long you read today, the weather, a game of chess: tiles you set out from CalmPilot Studio.</span>
 </figcaption>
 </figure>
 
 <figure style="flex: 1 1 300px; max-width: 340px; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 28px">
-<div role="img" aria-label="A note from an AI agent on the reader, with Yes, No and Later to answer it" style="width: 300px; box-sizing: border-box; padding: 22px 18px 40px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 26px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18)">
-<div style="position: relative; width: 264px; height: 440px; overflow: hidden; background: #ffffff; border-radius: 3px">
-<div style="position: absolute; top: 0; left: 0; width: 480px; height: 800px; transform: scale(0.55); transform-origin: 0 0; background: #ffffff; color: #000000; font-family: 'Lexend Deca', sans-serif">
-<div style="height: 56px; display: flex; align-items: center; padding: 0 20px; font-size: 22px; font-weight: 500"><span style="width: 90px">9:41</span><span style="flex: 1; text-align: center; font-size: 23px">Agent</span><span style="width: 90px; display: flex; justify-content: flex-end; align-items: center; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0"></path><circle cx="12" cy="20" r="1"></circle></svg><span style="width: 30px; height: 15px; background: #000000; border-radius: 3px"></span></span></div>
-<div style="padding: 24px; display: flex; flex-direction: column; gap: 14px">
-<span style="display: flex; align-items: center; gap: 10px; font-size: 15px; color: #666666"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="2"></rect><path d="M12 4v4M9 13h.01M15 13h.01M8 21v-3M16 21v-3"></path></svg>Your agent · just now</span>
-<span style="font-size: 25px; font-weight: 500">Dentist</span>
-<span style="font-size: 24px; line-height: 1.35; padding-bottom: 16px; border-bottom: 2px solid #000000">Tuesday 3:30 is free. Shall I book it?</span>
-<span style="font-size: 19px; font-weight: 500; margin-top: 10px">Answer</span>
-<span style="font-size: 15px; color: #666666; margin-top: -8px">Your agent sees it when it next checks in.</span>
-<span style="height: 58px; box-sizing: border-box; border: 2.5px solid #000000; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; font-size: 22px">Yes<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
-<span style="height: 58px; box-sizing: border-box; border: 2.5px solid #000000; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; font-size: 22px">No<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
-<span style="height: 58px; box-sizing: border-box; border: 2.5px solid #000000; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; font-size: 22px">Later<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
-</div>
-</div>
-</div>
-</div>
+<div style="width: 300px; box-sizing: border-box; padding: 22px 18px 40px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 26px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18)"><img src="img/reader_note.png" width="480" height="800" loading="lazy" alt="A note from Claude on the reader: Tuesday 3:30 is free, shall I book it? Yes, No and Later to answer it" style="display: block; width: 100%; height: auto; border-radius: 3px"></div>
 <figcaption style="display: flex; flex-direction: column; gap: 10px; text-align: left; align-self: stretch">
 <strong style="font-size: 22px; font-weight: 500">Notes from your agents</strong>
-<span style="font-size: 16px; line-height: 1.6; font-weight: 300; color: #3d3a33">Your AI agent can leave a note or a question on the reader, away from your phone. Answer with a tap; it picks up your answer next time it checks in.</span>
+<span style="font-size: 16px; line-height: 1.6; font-weight: 300; color: #3d3a33">Claude, or any agent that speaks MCP, can leave a note or a question on the reader, away from your phone. Answer with a tap; it picks up your answer next time it checks in.</span>
 </figcaption>
 </figure>
 
 <figure style="flex: 1 1 300px; max-width: 340px; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 28px">
-<div role="img" aria-label="A page of Pride and Prejudice with a word looked up in the dictionary" style="width: 300px; box-sizing: border-box; padding: 22px 18px 40px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 26px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18)">
-<div style="position: relative; width: 264px; height: 440px; overflow: hidden; background: #ffffff; border-radius: 3px">
-<div style="position: absolute; top: 0; left: 0; width: 480px; height: 800px; transform: scale(0.55); transform-origin: 0 0; background: #ffffff; color: #000000; font-family: 'Lexend Deca', sans-serif">
-<div style="padding: 34px 28px 0; display: flex; flex-direction: column; gap: 18px">
-<span style="font-size: 42px; font-weight: 700">Chapter 1</span>
-<p style="margin: 0; font-size: 23px; line-height: 1.36; text-align: justify">It is a truth universally <span style="background: #000000; color: #ffffff; padding: 0 3px">acknowledged</span>, that a single man in possession of a good fortune, must be in want of a wife.</p>
-<p style="margin: 0; font-size: 23px; line-height: 1.36; text-align: justify">However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.</p>
-</div>
-<div style="position: absolute; top: 300px; left: 22px; right: 22px; background: #ffffff; border: 2.5px solid #000000; border-radius: 16px">
-<div style="display: flex; align-items: center; justify-content: space-between; padding: 18px 22px; border-bottom: 2px solid #000000; font-size: 25px; font-weight: 500">acknowledge<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></div>
-<div style="padding: 16px 22px 18px; display: flex; flex-direction: column; gap: 12px; font-size: 18px; line-height: 1.4">
-<span>v 1: declare to be true or admit the existence or reality or truth of</span>
-<span>2: express recognition of the presence or existence of, or acquaintance with</span>
-<span style="font-size: 14px; color: #666666">English · WordNet</span>
-</div>
-</div>
-<div style="position: absolute; left: 28px; right: 28px; bottom: 18px; display: flex; justify-content: space-between; font-size: 14px; color: #555555"><span>1 of 412</span><span>Pride and Prejudice</span><span>1%</span></div>
-</div>
-</div>
-</div>
+<div style="width: 300px; box-sizing: border-box; padding: 22px 18px 40px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 26px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18)"><img src="img/reader_define.png" width="480" height="800" loading="lazy" alt="A page of Man and Superman with the word servility looked up in the dictionary" style="display: block; width: 100%; height: auto; border-radius: 3px"></div>
 <figcaption style="display: flex; flex-direction: column; gap: 10px; text-align: left; align-self: stretch">
 <strong style="font-size: 22px; font-weight: 500">And it reads beautifully</strong>
 <span style="font-size: 16px; line-height: 1.6; font-weight: 300; color: #3d3a33">Your EPUBs in the fonts you choose, Standard Ebooks' classics, and a dictionary under your finger.</span>
 </figcaption>
 </figure>
 
+</div>
+</section>
+
+<section id="agent" style="background: #e7e0cf">
+<div style="max-width: 1200px; box-sizing: border-box; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 22px">
+<span style="font-size: 13px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #5c574d">Why an agent in an e-reader?</span>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 500; letter-spacing: -1.2px">A dictionary knows the words. Your agent knows what they're about.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; color: #3d3a33">Shaw expected you to know who Carnegie was, and what was in Rhodes's will. You can know every word on the page and still miss the joke.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; color: #3d3a33">Hold a passage and press Explain, then read on. A note comes back with who and what it refers to and what the writer is getting at, in your language, without giving away the rest of the book. Ask for more, or for simpler words.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; color: #3d3a33">The agent comes with CalmPilot and runs on the reader itself. You choose its AI model, and you can talk to it from Telegram too.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #5c574d">It needs Wi-Fi and a key for the model, from OpenRouter for one. Until you give it a key it does nothing, and the reader reads just the same.</p>
+</div>
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 32px">
+<div style="width: 300px; box-sizing: border-box; padding: 22px 18px 40px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 26px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18)"><img src="img/reader_explain.png" width="480" height="800" loading="lazy" alt="A passage of Man and Superman about Carnegie and Rhodes picked out, with Save, Define, Explain and Cancel above it" style="display: block; width: 100%; height: auto; border-radius: 3px"></div>
+<div style="width: 300px; box-sizing: border-box; padding: 22px 18px 40px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 26px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18)"><img src="img/reader_explained.png" width="480" height="800" loading="lazy" alt="The agent's note on the passage: Shaw is arguing that Edwardian English society is defined not by noble Imperialism, but by a craven, desperate worship of extreme wealth" style="display: block; width: 100%; height: auto; border-radius: 3px"></div>
+</div>
 </div>
 </section>
 
@@ -162,6 +119,10 @@
 <h2 style="margin: 0; font-size: 48px; line-height: 1.05; font-weight: 500; letter-spacing: -1.2px">Asleep, it still tells the time.</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; color: #d8d3c6">Other e-readers sleep on a book cover. This one wakes for an instant each minute, redraws the time in figures you can read from across the room, and goes back to sleep.</p>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; color: #d8d3c6">Stand it on a desk and the clock turns to fit. Touch it at night and it lights, warm, for a moment.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 18px">
+<img src="img/reader_words.png" width="480" height="800" loading="lazy" alt="A sleep screen made of words in black and greys: CalmPilot, Your books, No account, Ask your agent, Read, App store and more" style="flex: none; display: block; width: 168px; height: auto; border-radius: 6px">
+<p style="flex: 1 1 160px; margin: 0; font-size: 16px; line-height: 1.6; font-weight: 300; color: #d8d3c6">Or let it sleep on a book cover, a picture of yours, or words of yours: a poem, the family's names, what you stand for. CalmPilot Studio sets them to fill the screen.</p>
+</div>
 </div>
 <figure style="flex: 999 1 420px; min-width: 0; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px">
 <img src="img/clocks.jpg" width="1145" height="1700" loading="lazy" alt="Two sleeping readers showing the time, lit warm in a dark room: one upright on a stand reads Wednesday, 11 over 19, December 2; the other, on its side, reads Wednesday, 11:19, December 2." style="display: block; width: 100%; max-width: 460px; height: auto; border-radius: 24px">
@@ -174,7 +135,7 @@
 <div style="display: flex; flex-direction: column; gap: 18px; max-width: 720px">
 <span style="font-size: 13px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #5c574d">Apps</span>
 <h2 style="margin: 0; font-size: 48px; line-height: 1.05; font-weight: 500; letter-spacing: -1.2px">Apps you can write in an afternoon.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; color: #3d3a33">Get chess, the night sky over your city or a new Word Hive every day, from CalmPilot Studio or on the reader. Or write your own in Python: a folder with a manifest and a main.py. Share it on ScriptoHub and every CalmPilot reader can get it.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; color: #3d3a33">Get chess, the night sky over your city or a new Word Hive every day, from CalmPilot Studio or on the reader. Or write your own in Python: a folder with a manifest and a main.py. Share it on ScriptoHub and, once it has been scanned for viruses and approved, every CalmPilot reader can get it.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch">
 <div style="flex: 1 1 420px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
@@ -218,53 +179,11 @@
 <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 22px">
 <span style="font-size: 13px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #5c574d">CalmPilot Studio</span>
 <h2 style="margin: 0; font-size: 44px; line-height: 1.07; font-weight: 500; letter-spacing: -1.1px">The fiddly parts happen in your browser, so the reader stays for reading.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; color: #3d3a33">CalmPilot Studio is the reader's other half, a web page. Drag tiles to lay out Home. Drop in books and fonts, or pick from Standard Ebooks. Choose dictionaries and the sleep screen, get apps. Press Send to reader, and its Home redraws at once.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5c574d">Nothing to install. It finds your reader on your Wi-Fi, from a computer or a phone.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; font-weight: 300; color: #3d3a33">CalmPilot Studio is the reader's other half, a web page. Drag tiles to lay out Home. Drop in books and fonts, or pick from Standard Ebooks. Choose dictionaries, make a sleep screen, get apps. Press Send to reader, and its Home redraws at once.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5c574d">Nothing to install and no account. It finds your reader on your Wi-Fi, from a computer or a phone, and both speak English, German, Spanish and French.</p>
 <a href="https://studio.calmpilot.ink/" data-goatcounter-click="to-studio" style="align-self: flex-start; display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 999px; background: #191816; color: #fbf9f4; font-size: 16px; font-weight: 500; text-decoration: none">Open CalmPilot Studio</a>
 </div>
-<div class="wide" role="img" aria-label="CalmPilot's web app, arranging the reader's Home: a list of tiles, the reader's grid, and Send to reader" style="flex: 999 1 560px; min-width: 0; background: #fbf9f4; border: 1px solid #ddd7ca; border-radius: 16px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.14); overflow: hidden; font-size: 13px">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 16px; border-bottom: 1px solid #ddd7ca">
-<span style="width: 10px; height: 10px; border-radius: 999px; background: #cfc8b8"></span><span style="width: 10px; height: 10px; border-radius: 999px; background: #cfc8b8"></span><span style="width: 10px; height: 10px; border-radius: 999px; background: #cfc8b8"></span>
-<span style="flex: 1; margin-left: 12px; padding: 5px 12px; border-radius: 999px; background: #f2efe7; color: #5c574d; font-size: 12px">CalmPilot · Home</span>
-</div>
-<div style="display: flex; min-height: 400px">
-<div style="flex: none; width: 138px; box-sizing: border-box; padding: 14px 10px; border-right: 1px solid #ddd7ca; display: flex; flex-direction: column; gap: 3px">
-<span style="display: flex; align-items: center; gap: 6px; padding: 0 8px 10px; font-weight: 600"><span style="width: 8px; height: 8px; border-radius: 999px; background: #23875a"></span>X4 Pro</span>
-<span style="padding: 7px 8px; border-radius: 7px; background: #e6dfcf; font-weight: 600">Home</span>
-<span style="padding: 7px 8px">Apps</span>
-<span style="padding: 7px 8px">Books and fonts</span>
-<span style="padding: 7px 8px">Standard Ebooks</span>
-<span style="padding: 7px 8px">Dictionaries</span>
-<span style="padding: 7px 8px">Sleep screen</span>
-</div>
-<div style="flex: none; width: 128px; box-sizing: border-box; padding: 14px 12px; display: flex; flex-direction: column; gap: 7px">
-<span style="font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #5c574d">Tiles</span>
-<span style="padding: 7px 9px; border: 1px solid #cfc8b8; border-radius: 8px">Clock</span>
-<span style="padding: 7px 9px; border: 1px solid #cfc8b8; border-radius: 8px">Read today</span>
-<span style="padding: 7px 9px; border: 1px solid #cfc8b8; border-radius: 8px">Carry on</span>
-<span style="padding: 7px 9px; border: 1px solid #cfc8b8; border-radius: 8px">Weather</span>
-<span style="padding: 7px 9px; border: 1px solid #cfc8b8; border-radius: 8px">Word Hive</span>
-<span style="padding: 7px 9px; border: 1px solid #cfc8b8; border-radius: 8px">Month</span>
-<span style="padding: 7px 9px; border: 1px solid #cfc8b8; border-radius: 8px">Picture</span>
-</div>
-<div style="flex: 1; min-width: 0; padding: 18px 8px; display: flex; justify-content: center; background: #f2efe7">
-<div style="width: 216px; height: 364px; box-sizing: border-box; padding: 8px; background: #ffffff; border: 1px solid #cfc8b8; border-radius: 6px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 6px; font-size: 11px; color: #000000">
-<span style="border: 1.5px solid #000000; border-radius: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 22px; font-weight: 600">9:41</span>
-<span style="border: 1.5px solid #000000; border-radius: 8px; padding: 7px; display: flex; flex-direction: column; justify-content: space-between">Read today<strong style="font-size: 18px; font-weight: 600">24 min</strong></span>
-<span style="grid-column: 1 / span 2; grid-row: 2 / span 2; border: 1.5px solid #000000; border-radius: 8px; outline: 3px solid #3f6f86; outline-offset: 2px; padding: 7px; display: flex; gap: 8px"><span style="flex: none; width: 78px; background: #1a1a1a"></span><span style="display: flex; flex-direction: column; gap: 4px">Carry on<strong style="font-size: 13px; font-weight: 600; line-height: 1.2">Pride and Prejudice</strong></span></span>
-<span style="border: 1.5px solid #000000; border-radius: 8px; padding: 7px; display: flex; flex-direction: column; justify-content: space-between">Lisbon<strong style="font-size: 18px; font-weight: 600">14°</strong></span>
-<span style="border: 1.5px solid #000000; border-radius: 8px; padding: 7px; display: flex; flex-direction: column; justify-content: space-between">Word Hive<strong style="font-size: 18px; font-weight: 600">18</strong></span>
-</div>
-</div>
-<div style="flex: none; width: 150px; box-sizing: border-box; padding: 14px 12px; border-left: 1px solid #ddd7ca; display: flex; flex-direction: column; gap: 10px">
-<strong style="font-size: 14px; font-weight: 600">Carry on</strong>
-<span style="font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #5c574d">Size</span>
-<span style="display: flex; gap: 6px"><span style="padding: 5px 9px; border: 1px solid #cfc8b8; border-radius: 999px">2 × 1</span><span style="padding: 5px 9px; border-radius: 999px; background: #191816; color: #fbf9f4">2 × 2</span></span>
-<span style="flex: 1"></span>
-<span style="padding: 9px 0; border-radius: 999px; background: #191816; color: #fbf9f4; text-align: center; font-weight: 500">Send to reader</span>
-</div>
-</div>
-</div>
+<img src="img/studio.jpg" width="1204" height="820" loading="lazy" alt="CalmPilot Studio arranging the Picco's Home: a list of tiles, and the reader's screen with the clock, Chess, Stocks, Books and Apps on it" style="flex: 999 1 560px; display: block; min-width: 0; width: 100%; height: auto; border: 1px solid #ddd7ca; border-radius: 16px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.14)">
 </section>
 
 <section style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 0 32px 72px">
