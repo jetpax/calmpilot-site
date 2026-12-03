@@ -1,8 +1,8 @@
 The licenses of CalmPilot, CalmPilot Studio, Scripto Studio and botIQ
 
-CalmPilot is under the MIT License, and botIQ, pyDirect, PFC, Scripto
-Studio and ScriptoHub under the Peace Software License. Both are below, and after them
-the licenses of the work by others, with a word on what each is used for:
+CalmPilot, botIQ, pyDirect, PFC, Scripto Studio and ScriptoHub are under the Peace
+Software License. It is below, and after it the licenses of the work by others, with a
+word on what each is used for. An app is under the LICENSE in its own folder.
 
   MicroPython (MIT)
   micropython-lib (MIT)
@@ -67,37 +67,7 @@ the licenses of the work by others, with a word on what each is used for:
 
 
 ==============================================================================
-CalmPilot: the MIT License
-==============================================================================
-
-MIT License
-
-Copyright (c) 2025-2026 Jonathan Elliot Peace
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-This license does not include the CalmPilot name or logo. Work by others keeps its own
-license: see licenses.txt in scripto/calmpilot. Each app in apps/ is under the LICENSE in its
-own folder.
-
-==============================================================================
-botIQ, pyDirect, PFC, Scripto Studio and ScriptoHub
+CalmPilot, botIQ, pyDirect, PFC, Scripto Studio and ScriptoHub
 ==============================================================================
 
 Peace Software License
