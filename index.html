@@ -29,7 +29,10 @@
 <a href="#clock" style="color: #191816; text-decoration: none">The clock</a>
 <a href="#apps" style="color: #191816; text-decoration: none">Apps</a>
 <a href="#webapp" style="color: #191816; text-decoration: none">CalmPilot Studio</a>
-<a href="https://www.reddit.com/r/CalmPilot/" data-goatcounter-click="to-reddit" style="color: #191816; text-decoration: none">Community</a>
+<details class="menu">
+<summary>Community<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+<div><a href="https://discord.gg/p3m6EVVDy9" data-goatcounter-click="to-discord">Discord</a><a href="https://www.reddit.com/r/CalmPilot/" data-goatcounter-click="to-reddit">Reddit</a></div>
+</details>
 <a href="https://studio.calmpilot.ink/" data-goatcounter-click="to-studio" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 999px; background: #191816; color: #fbf9f4; font-weight: 500; text-decoration: none">Set up a reader</a>
 </nav>
 </header>
@@ -201,10 +204,17 @@
 <a href="make.html" style="color: #5c574d">Make an app</a>
 <a href="guide.html" style="color: #5c574d">App guide</a>
 <a href="https://scriptohub.ai" style="color: #5c574d">ScriptoHub</a>
-<a href="https://www.reddit.com/r/CalmPilot/" data-goatcounter-click="to-reddit" style="color: #5c574d">Community</a>
+<a href="https://discord.gg/p3m6EVVDy9" data-goatcounter-click="to-discord" style="color: #5c574d">Discord</a>
+<a href="https://www.reddit.com/r/CalmPilot/" data-goatcounter-click="to-reddit" style="color: #5c574d">Reddit</a>
 <a href="licenses.html" style="color: #5c574d">Licenses</a>
 </footer>
 </div>
+<script>
+// Community closes when you press anywhere else, or Escape
+const menu = document.querySelector('.menu')
+addEventListener('click', e => { if (!menu.contains(e.target) || e.target.closest('.menu a')) menu.open = false })
+addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus() } })
+</script>
 <script data-goatcounter="https://calmpilot.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
