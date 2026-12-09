@@ -48,20 +48,43 @@
 </div>
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #5c574d">A few minutes in Chrome or Edge, with a USB cable. After that, any browser on your Wi-Fi.</p>
 </div>
-<div style="flex: 1 1 340px; display: flex; justify-content: center; position: relative">
-<div aria-hidden="true" style="position: absolute; width: 440px; height: 440px; top: 50%; left: 50%; margin: -220px 0 0 -220px; border-radius: 999px; background: #e7e0cf"></div>
-<div role="img" aria-label="CalmPilot's night clock on the reader: Monday, 05:07, November 30" style="position: relative; width: 330px; height: 540px; box-sizing: border-box; padding: 30px 20px 64px; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 34px; box-shadow: 0 34px 70px rgba(25, 24, 22, 0.25)">
-<div style="height: 100%; box-sizing: border-box; background: #121212; border-radius: 4px; padding: 24px 0 20px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; color: #efece4">
-<span style="font-size: 27px; font-weight: 500; letter-spacing: 0.5px">MONDAY</span>
-<span style="display: flex; flex-direction: column; align-items: center; font-size: 152px; font-weight: 500; line-height: 0.92; letter-spacing: -4px"><span>05</span><span>07</span></span>
-<span style="font-size: 25px; font-weight: 500; letter-spacing: 0.5px">NOVEMBER 30</span>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center; position: relative">
+<div aria-hidden="true" class="hs-disc"></div>
+<!-- slides -->
+<div class="hs" role="group" aria-roledescription="slideshow" aria-label="CalmPilot, a screen at a time">
+<div class="hs-stage">
+<div class="hs-slide hs-reader hs-on" data-caption="Home shows the time, your reading today and the book you&#x27;re in."><img src="img/slides/home.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Touch and hold a word to look it up."><img data-src="img/slides/word.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Select a passage to save it, look it up or have it explained."><img data-src="img/slides/passage.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="The reader&#x27;s agent explains what you picked out."><img data-src="img/slides/agent.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-studio" aria-hidden="true" data-caption="In Studio, put tiles on the reader&#x27;s Home: tap one, or drag it on."><img data-src="img/slides/studio-home.jpg" width="622" height="703" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Send it, and the reader&#x27;s Home changes to match."><img data-src="img/slides/home-hive.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-studio" aria-hidden="true" data-caption="Choose from thousands of free books from Project Gutenberg and Standard Ebooks, and send them to the reader."><img data-src="img/slides/library.jpg" width="588" height="733" alt=""></div>
+<div class="hs-slide hs-studio" aria-hidden="true" data-caption="Books go straight from your computer to the reader over your Wi-Fi, encrypted. No cloud, no account."><img data-src="img/slides/send.jpg" width="622" height="694" alt=""></div>
+<div class="hs-slide hs-studio" aria-hidden="true" data-caption="Drop in a PDF, and Studio makes it ready for the reader by itself."><img data-src="img/slides/pdf-drop.jpg" width="622" height="694" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Its pages fit the screen, with the margins trimmed."><img data-src="img/slides/pdf-page.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Weather: now, the next hours and the days ahead."><img data-src="img/slides/weather.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Ink Sky: the night sky over you, worked out on the reader."><img data-src="img/slides/sky.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Play chess against the reader, or with a friend."><img data-src="img/slides/chess.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Puzzles and games, drawn for e-paper."><img data-src="img/slides/sokoban.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Small apps for every day. Add more from Get apps."><img data-src="img/slides/stocks.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="On its stand at night, it can be a large, quiet clock."><img data-src="img/slides/clock.png" width="480" height="800" alt=""></div>
+<div class="hs-slide hs-reader" aria-hidden="true" data-caption="Asleep, it shows a picture you choose, or your own words."><img data-src="img/slides/asleep.png" width="480" height="800" alt=""></div>
+</div>
+<p class="hs-caption">Home shows the time, your reading today and the book you&#x27;re in.</p>
+<div class="hs-controls" hidden>
+<button type="button" class="hs-prev" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button type="button" class="hs-pause" aria-label="Pause"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path class="hs-icon-pause" d="M5.5 3.5v9M10.5 3.5v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="hs-icon-play" d="M5.5 3.2v9.6L12.8 8z" fill="currentColor"/></svg></button>
+<span class="hs-count">1 / 17</span>
+<button type="button" class="hs-next" aria-label="Next"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
 </div>
+<!-- /slides -->
 </div>
 </section>
 
 <figure style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 0 32px 104px; display: flex; flex-direction: column; gap: 14px">
-<img src="img/readers.jpg" width="1577" height="994" alt="Two readers running CalmPilot on a bamboo table. The BOOX Picco's Home has Apps, Agent, The Adventures of Sherlock Holmes at 43%, three share prices, Books and Settings. The Xteink X4 Pro's has the time, Agent, Man and Superman, Books and Apps." style="display: block; width: 100%; height: auto; border-radius: 24px">
+<img src="img/readers.jpg" width="1577" height="994" loading="lazy" alt="Two readers running CalmPilot on a bamboo table. The BOOX Picco's Home has Apps, Agent, The Adventures of Sherlock Holmes at 43%, three share prices, Books and Settings. The Xteink X4 Pro's has the time, Agent, Man and Superman, Books and Apps." style="display: block; width: 100%; height: auto; border-radius: 24px">
 <figcaption style="font-size: 14px; line-height: 1.5; color: #5c574d">CalmPilot on a BOOX Picco, left, and an Xteink X4 Pro, each with the Home its owner arranged.</figcaption>
 </figure>
 
@@ -215,6 +238,7 @@ const menu = document.querySelector('.menu')
 addEventListener('click', e => { if (!menu.contains(e.target) || e.target.closest('.menu a')) menu.open = false })
 addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus() } })
 </script>
+<script src="site.js" defer></script>
 <script data-goatcounter="https://calmpilot.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

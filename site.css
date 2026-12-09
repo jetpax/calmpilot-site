@@ -21,3 +21,29 @@ img { max-width: 100%; }
   main h2 { font-size: 24px !important; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* The hero's slides: Studio's install screens, a slow fade every 7 s (site.js, tools/site_slides.py).
+   A screen of the reader stands in the reader's outline; one of Studio in a page's. */
+.hs-disc { position: absolute; width: min(440px, 100%); aspect-ratio: 1; top: 42%; left: 50%; transform: translate(-50%, -50%); border-radius: 999px; background: #e7e0cf; }
+.hs { position: relative; width: min(380px, 100%); display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.hs-stage { position: relative; width: 100%; aspect-ratio: 380 / 540; }
+.hs-slide { position: absolute; inset: 0; margin: auto; box-sizing: border-box; opacity: 0; transition: opacity 1.6s ease; }
+.hs-slide.hs-on { opacity: 1; }
+.hs-reader { height: 100%; aspect-ratio: 316 / 540; padding: 7% 5.7% 12.5%; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 30px; box-shadow: 0 30px 60px rgba(25, 24, 22, 0.22); }
+.hs-studio { width: 100%; height: fit-content; overflow: hidden; background: #fff; border: 1px solid #d8d3c6; border-radius: 12px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18); }
+.hs-slide img { display: block; width: 100%; height: auto; border-radius: 3px; }
+.hs-studio img { border-radius: 0; }
+.hs-caption { margin: 0; min-height: 3.1em; max-width: 340px; text-align: center; font-size: 16px; line-height: 1.55; font-weight: 300; color: #3d3a33; }
+.hs-caption.hs-fade { animation: hs-fade 1.6s ease; }
+@keyframes hs-fade { from { opacity: 0; } to { opacity: 1; } }
+.hs-controls { display: flex; align-items: center; gap: 6px; margin-top: -6px; color: #5c574d; }
+.hs-controls[hidden] { display: none; }
+.hs-controls button { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 999px; background: none; color: inherit; cursor: pointer; }
+.hs-controls button:hover { background: #e7e0cf; color: #191816; }
+.hs-controls button:focus-visible { outline: 3px solid #3f6f86; outline-offset: 1px; }
+.hs-count { min-width: 52px; text-align: center; font-size: 13px; font-variant-numeric: tabular-nums; }
+.hs-pause .hs-icon-play, .hs-paused .hs-pause .hs-icon-pause { display: none; }
+.hs-paused .hs-pause .hs-icon-play { display: inline; }
+@media (prefers-reduced-motion: reduce) {
+  .hs-slide { transition: none; }
+  .hs-caption.hs-fade { animation: none; }
+}
