@@ -1,10 +1,9 @@
-// The hero's slides (tools/site_slides.py writes them): one every 7 s, slowly, while they're on
-// screen. The first frame is in the page; each of the others loads a slide ahead of being shown.
-// The arrows step through and it carries on from there; the middle button stops and starts it.
-// Under reduced motion it still moves on, without the fade.
-(() => {
-  const box = document.querySelector('.hs')
-  if (!box) return
+// The page's slideshows (tools/site_slides.py writes them: the reader itself in the hero, its apps
+// in the Apps section), each by itself: one slide every 7 s, slowly, while it is on screen. The
+// first frame is in the page; each of the others loads a slide ahead of being shown. The arrows
+// step through and it carries on from there; the middle button stops and starts it. Under reduced
+// motion it still moves on, without the fade.
+document.querySelectorAll('.hs').forEach((box) => {
   const slides = [...box.querySelectorAll('.hs-slide')]
   const caption = box.querySelector('.hs-caption')
   const count = box.querySelector('.hs-count')
@@ -32,9 +31,9 @@
   box.querySelector('.hs-prev').onclick = () => { show(at - 1); run() }
   box.querySelector('.hs-next').onclick = () => { show(at + 1); run() }
   pause.onclick = () => { playing = !playing; if (playing) show(at + 1); run() }
-  new IntersectionObserver(([e]) => { seen = e.isIntersecting; run() }).observe(box)
+  // The slide after the one showing is fetched once the show is on screen, not before
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen) load(at + 1); run() }).observe(box)
   document.addEventListener('visibilitychange', run)
-  addEventListener('load', () => load(1))
   box.querySelector('.hs-controls').hidden = false
   run()
-})()
+})
