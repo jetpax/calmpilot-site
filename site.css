@@ -15,6 +15,19 @@ img { max-width: 100%; }
 .menu div { position: absolute; z-index: 2; top: calc(100% + 10px); left: -16px; min-width: 130px; padding: 6px 0; border: 1px solid #d8d3c6; border-radius: 12px; background: #fbf9f4; }
 .menu div a { display: block; padding: 10px 16px; color: #191816; text-decoration: none; }
 .menu div a:hover { background: #f2efe7; }
+/* Rendered readers, standing on the page on their own shadows; and the two at night, fading into its black */
+.stood { flex: 1 1 300px; display: block; width: 100%; min-width: 0; max-width: 420px; height: auto; }
+figure > .stood { flex: none; }
+/* Three in a row at their true sizes, their frames' empty edges over one another; under one another on a phone */
+.row { display: flex; justify-content: center; margin: -24px 0 -32px; }
+.row img { flex: none; display: block; width: 38%; max-width: none; height: auto; margin: 0 -2.4%; }
+@media (max-width: 760px) {
+  .row { flex-direction: column; align-items: center; }
+  .row img { width: min(118%, 460px); margin: 0 -9%; }
+}
+.night { display: block; width: 116%; max-width: none; height: auto; margin: -4% -8%; }
+.desk { flex: 999 1 560px; min-width: 0; }
+.desk img { display: block; width: 114%; max-width: none; height: auto; margin: 0 -7%; }
 @media (max-width: 640px) {
   h1 { font-size: 38px !important; letter-spacing: -0.8px !important; }
   h2 { font-size: 30px !important; letter-spacing: -0.5px !important; }
@@ -22,17 +35,23 @@ img { max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 /* The slideshows, the hero's and the Apps section's: Studio's install screens, a slow fade every 7 s (site.js, tools/site_slides.py).
-   A screen of the reader stands in the reader's outline; one of Studio in a page's. */
+   A screen of the reader is printed on a rendered reader, an X4 Pro in the hero and a Picco under Apps, which
+   fades away while one of Studio shows, in a page's outline. The frames and the numbers that lay a slide on
+   their screens come from tools/renders/site.py. */
 .hs-disc { position: absolute; width: min(440px, 100%); aspect-ratio: 1; top: 42%; left: 50%; transform: translate(-50%, -50%); border-radius: 999px; background: #e7e0cf; }
 .hs { position: relative; width: min(380px, 100%); display: flex; flex-direction: column; align-items: center; gap: 18px; }
-.hs-stage { position: relative; width: 100%; aspect-ratio: 380 / 540; }
+.hs-stage { position: relative; isolation: isolate; width: 100%; aspect-ratio: 380 / 540; --screen-top: 5.33%; --screen-high: 80.35%; }
+.hs-stage::before { content: ""; position: absolute; top: -19.05%; left: 50%; height: 148.48%; aspect-ratio: 0.6968; transform: translateX(-50%); background: url("img/frame-x4.webp") 0 0 / 100% 100% no-repeat; transition: opacity 1.6s ease; }
+#apps .hs-stage { --screen-top: 4.39%; --screen-high: 78.98%; }
+#apps .hs-stage::before { top: -18.72%; height: 147.66%; aspect-ratio: 0.6888; background-image: url("img/frame-picco.webp"); }
+.hs-stage:has(.hs-studio.hs-on)::before { opacity: 0; }
 .hs-slide { position: absolute; inset: 0; margin: auto; box-sizing: border-box; opacity: 0; transition: opacity 1.6s ease; }
 .hs-slide.hs-on { opacity: 1; }
-.hs-reader { height: 100%; aspect-ratio: 316 / 540; padding: 7% 5.7% 12.5%; background: #f4f3ef; border: 1px solid #cfcbc0; border-radius: 30px; box-shadow: 0 30px 60px rgba(25, 24, 22, 0.22); }
+.hs-reader { inset: var(--screen-top) 0 auto; height: var(--screen-high); aspect-ratio: 480 / 800; margin: 0 auto; mix-blend-mode: multiply; }
+.hs-reader img { opacity: 0.88; }
 .hs-studio { width: 100%; height: fit-content; overflow: hidden; background: #fff; border: 1px solid #d8d3c6; border-radius: 12px; box-shadow: 0 24px 50px rgba(25, 24, 22, 0.18); }
-.hs-slide img { display: block; width: 100%; height: auto; border-radius: 3px; }
-.hs-studio img { border-radius: 0; }
-.hs-caption { margin: 0; min-height: 3.1em; max-width: 340px; text-align: center; font-size: 16px; line-height: 1.55; font-weight: 300; color: #3d3a33; }
+.hs-slide img { display: block; width: 100%; height: auto; }
+.hs-caption { margin: 20px 0 0; min-height: 3.1em; max-width: 340px; text-align: center; font-size: 16px; line-height: 1.55; font-weight: 300; color: #3d3a33; }
 .hs-caption.hs-fade { animation: hs-fade 1.6s ease; }
 @keyframes hs-fade { from { opacity: 0; } to { opacity: 1; } }
 .hs-controls { display: flex; align-items: center; gap: 6px; margin-top: -6px; color: #5c574d; }
@@ -44,6 +63,6 @@ img { max-width: 100%; }
 .hs-pause .hs-icon-play, .hs-paused .hs-pause .hs-icon-pause { display: none; }
 .hs-paused .hs-pause .hs-icon-play { display: inline; }
 @media (prefers-reduced-motion: reduce) {
-  .hs-slide { transition: none; }
+  .hs-slide, .hs-stage::before { transition: none; }
   .hs-caption.hs-fade { animation: none; }
 }
