@@ -43,7 +43,7 @@ word on what each is used for. An app is under the LICENSE in its own folder.
   IBM Plex Sans (SIL Open Font License)
   Dosis (SIL Open Font License)
   Google Sans (SIL Open Font License)
-  Noto Serif, Noto Serif Hebrew, Noto Naskh Arabic, Noto Serif Telugu (SIL Open Font License)
+  Noto Serif, Noto Serif Hebrew, Noto Naskh Arabic, Noto Serif Telugu, Noto Serif Bengali (SIL Open Font License)
   Noto Sans CJK (SIL Open Font License)
   Tabler Icons (MIT)
   Material Symbols (Apache-2.0)
@@ -3885,7 +3885,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ==============================================================================
-Noto Serif, Noto Serif Hebrew, Noto Naskh Arabic, Noto Serif Telugu
+Noto Serif, Noto Serif Hebrew, Noto Naskh Arabic, Noto Serif Telugu, Noto Serif Bengali
 ==============================================================================
 
 Type. SIL Open Font License.
