@@ -373,17 +373,19 @@ name: "Hello"
 description: "Counts your taps."
 version: 1.0.0
 category: Apps
+appliances: [calmpilot]
 requires:
   needs: [display, touch]
 ---
 
 Counts your taps, and remembers them.</pre></div>
-<p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #3d3a33"><code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">category: Apps</code> is what puts it in Get apps. Then open
+<p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #3d3a33"><code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">category: Apps</code> and <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">appliances: [calmpilot]</code> are what put it in Get apps: it needs both. Keep <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">version</code>
+the same here and in <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">manifest.json</code>. Then open
 <a href="https://scriptohub.ai/upload">scriptohub.ai/upload</a>, sign in with GitHub, drop the folder on the page
-and press Publish ScriptO. It is checked for malware first, which takes
-from a minute to an hour or more, and then every CalmPilot reader can get it. Each update is checked too,
-and the app is hidden meanwhile.</p>
+and press Publish ScriptO. We look at it first, and then every CalmPilot reader can get it. We look at each
+update too, and the app is hidden meanwhile.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #3d3a33">To update it, raise <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">version</code> in both <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">manifest.json</code> and <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">SKILL.md</code>, and upload it again.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #3d3a33">Each file can be up to 4 MB.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #3d3a33">The upload page takes text files only for now, so leave pictures out of the folder. An app that needs
 pictures to run can't be shared that way yet.</p></div>
 <div style="display: flex; flex-direction: column; gap: 18px"><h1 id="tiles-for-home" style="margin: 0; font-size: 44px; line-height: 1.08; font-weight: 500; letter-spacing: -1.1px">Tiles for Home</h1>
