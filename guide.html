@@ -97,11 +97,13 @@ ScriptoHub has its source. Stocks gets prices from the network, Weather has tile
   Waveshare 3.97, only such apps open; the others are shown faint.</li>
 <li><code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">"orientation": "landscape"</code> opens it on its side. <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">"header": false</code> gives it the whole screen,
   without CalmPilot's top row.</li>
+<li><code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">"wide": true</code>, if it lays itself out by <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">ctx.screen.width</code>. Without it, it is 480 wide, in the
+  middle of a screen that is wider.</li>
 </ul>
 <h2 id="trying-it-on-your-reader" style="margin: 40px 0 0; font-size: 28px; line-height: 1.2; font-weight: 500; letter-spacing: -0.5px">Trying it on your reader</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #3d3a33">Put the folder on the reader's SD card as <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">/sd/apps/hello/</code>. It is in Apps at once. An agent connected
 to the reader can do this for you: in CalmPilot Studio, open About and turn on Developer mode, then
-open Agent access, choose a password for agents, and paste the line it gives you into a terminal. After a change, close the app and
+open Agent access, press Turn on, and paste the line it gives you into a terminal. After a change, close the app and
 open it again.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #3d3a33">If an app fails, the reader says what went wrong in place of it, and Studio's terminal has the rest.
 <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">print()</code> and <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">ctx.log.info("...")</code> go to that terminal as well.</p>
@@ -133,7 +135,7 @@ open it again.</p>
 </tr>
 <tr>
 <td style="padding: 11px 16px; vertical-align: top; color: #3d3a33; border-bottom: 1px solid #ece6d9"><code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">on_pause(ctx)</code>, <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">on_resume(ctx)</code></td>
-<td style="padding: 11px 16px; vertical-align: top; color: #3d3a33; border-bottom: 1px solid #ece6d9">The keyboard opens over the app, and closes</td>
+<td style="padding: 11px 16px; vertical-align: top; color: #3d3a33; border-bottom: 1px solid #ece6d9">Another screen opens over the app (the keyboard, or Settings), and closes</td>
 </tr>
 <tr>
 <td style="padding: 11px 16px; vertical-align: top; color: #3d3a33; border-bottom: 1px solid #ece6d9"><code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.88em; padding: 2px 6px; border-radius: 6px; background: #e6dfcf; overflow-wrap: anywhere">on_leave(ctx)</code></td>
@@ -358,7 +360,7 @@ on Home has something to show.</p>
 </ul>
 <h2 id="settings-in-calmpilot-studio" style="margin: 40px 0 0; font-size: 28px; line-height: 1.2; font-weight: 500; letter-spacing: -0.5px">Settings in CalmPilot Studio</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #3d3a33">Typing is slow on e-paper, so your app can be set from CalmPilot Studio. Say what can be set in the
-manifest, and Studio draws the form, in Get apps under the app's Settings:</p>
+manifest, and Studio draws the form, in Apps under the app's Settings:</p>
 <div style="min-width: 0; background: #26241f; color: #e9e5da; border-radius: 18px; overflow: hidden"><div style="padding: 14px 18px 0; background: #191816; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px"><span style="display: inline-block; padding: 8px 12px; border-radius: 8px 8px 0 0; background: #26241f; color: #f2efe7">manifest.json</span></div><pre tabindex="0" style="margin: 0; padding: 20px 24px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; line-height: 1.65; overflow-x: auto">"settings": [
   {"key": "symbols", "label": "Stocks", "type": "list", "max": 8, "upper": true,
    "placeholder": "ANT", "hint": "Ticker symbols."}
